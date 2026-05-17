@@ -34,7 +34,7 @@ This semi-automatic system is **the starting point** for the evolution captured 
 
 ## The Story Behind the Code
 
-In 2017, spreads between Korean exchanges and overseas exchanges were wide — sometimes 20%+ during the Korean retail boom. Crude, hand-coded scripts captured those spreads at scale. The author's earliest arbitrage program from that period (2017, 5 months) turned 30M KRW into 200M KRW.
+In 2017, spreads between Korean exchanges and overseas exchanges were wide — sometimes 20%+ during the Korean retail boom. Crude, hand-coded scripts captured those spreads at scale. The author's earliest arbitrage program from that period (2017, 5 months) turned 30M KRW into 200M KRW. For the full narrative, see the blog post: [Cross-Exchange Arbitrage — When a 3% Margin Accidentally Rode an 8x Bull Run (2017)](https://kdkkh.github.io/posts/cross-exchange-arbitrage-2017/).
 
 The video above shows the semi-automatic system from that era. The operator watches order books, enters a trade size, the system computes profit per coin after all fees, sorts the candidates, and the operator clicks the winner. That manual selection step worked because spreads were wide enough that a few seconds of human latency didn't kill the trade.
 
